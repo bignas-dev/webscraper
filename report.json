@@ -1,0 +1,388 @@
+[
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/",
+    "heading": "Fantasy Ecommerce Catalog",
+    "first_paragraph": "Browse fantasy product listings, category pages, detail pages, prices, rarity, stock labels, and specifications.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/rookwatch-siege-plate-fan-1206/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/whisperleaf-scout-cloak-fan-1301/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/nightmarket-smuggler-cape-fan-1302/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starling-court-mantle-fan-1303/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/gloomfen-veilcloak-fan-1304/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunset-falcon-travel-cloak-fan-1305/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mistglass-infiltrator-wrap-fan-1306/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/page/2/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/arcane-staves/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/chestplates/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/cloaks/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/enchanted-rings/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/longswords/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/mana-potions/",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/categories/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/ashenfang-longsword-fan-1001/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/astral-observatory-grand-staff-fan-1106/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/bastion-pike-chestplate-fan-1201/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dawnscribe-rune-staff-fan-1104/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/dreadmarsh-graveguard-harness-fan-1204/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/frostvein-scepter-staff-fan-1105/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/garrison-oathblade-fan-1004/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/kingshade-bastard-sword-fan-1002/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/lionwake-tournament-cuirass-fan-1202/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/mirelight-hex-staff-fan-1103/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/moonlit-tournament-blade-fan-1003/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/starwell-apprentice-staff-fan-1101/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stonewarden-bulwark-plate-fan-1203/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/stormglass-channeling-staff-fan-1102/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunspire-relic-blade-fan-1006/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/sunvault-defender-plate-fan-1205/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  },
+  {
+    "url": "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/",
+    "heading": "Web Scraping Practice Sandbox",
+    "first_paragraph": "A stable fantasy ecommerce site for web scraping practice, category crawling, pagination, and clean HTML reports in Boot.dev courses.",
+    "outgoing_links": [
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/practice/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/terms-of-service/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/practice/ecommerce/",
+      "learnwebscraping.dev/practice/ecommerce/practice/ecommerce/products/verdant-duelist-saber-fan-1005/practice/",
+      "https://www.boot.dev/courses/build-web-scraper-typescript",
+      "https://www.boot.dev/courses/build-web-scraper-python",
+      "https://www.boot.dev/courses/build-web-scraper-golang",
+      "https://www.boot.dev"
+    ],
+    "image_urls": []
+  }
+]
